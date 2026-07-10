@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Cookie Dash</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="stage">
+  <canvas id="game"></canvas>
+
+  <div class="hud">
+    <div class="pill">🍪 <span id="scoreLabel">0</span></div>
+    <div class="pill">🍬 <span id="bestLabel">0</span></div>
+  </div>
+
+  <div class="touch-zones" id="touchZones">
+    <div id="zoneUp"></div>
+    <div id="zoneDown"></div>
+  </div>
+
+  <div class="overlay" id="startScreen">
+    <h1>🍪 Cookie Dash</h1>
+    <p>วิ่งหนีเตาอบ เก็บเยลลี่ให้ได้เยอะที่สุด! กระโดดข้ามของกีดขวาง หรือหมอบลอดใต้ของที่ลอยมา</p>
+    <div class="controls-hint">
+      <span class="key">↑ / Space = กระโดด</span>
+      <span class="key">↓ = หมอบ</span>
+      <span class="key">แตะจอครึ่งบน/ล่าง (มือถือ)</span>
+    </div>
+    <button class="btn" id="startBtn">เริ่มเกม</button>
+  </div>
+
+  <div class="overlay hidden" id="overScreen">
+    <h1>หมดแรงแล้ว! 🥲</h1>
+    <p id="overStats">คะแนน: 0</p>
+  <button class="btn" id="retryBtn">ลองอีกครั้ง</button>
+  </div>
+</div>
+
+<footer>ปุ่มลูกศร หรือแตะหน้าจอเพื่อควบคุมคุกกี้ของคุณ</footer>
+
+<audio id="bgMusic" src="cook.mp3" loop volume="1"></audio>
+
+<script src="game.js"></script>
+</body>
+</html>
